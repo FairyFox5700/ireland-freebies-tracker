@@ -155,7 +155,7 @@ def parse_listing(url: str, page: str) -> dict:
     image_url = urllib.parse.urljoin(url, html.unescape(image_match.group(1))) if image_match else None
     when_text = facts.get("When", "")
     details_text = " ".join([title, summary, *facts.values()])
-    no_purchase = bool(re.search(r"no purchase|free entry|free with|no .*charge", details_text, re.I)) or item_type == "free-item"
+    no_purchase = bool(re.search(r"no purchase|free entry|free to enter|free with|no .*charge", details_text, re.I)) or item_type == "free-item"
     return {
         "id": listing_id,
         "type": item_type,

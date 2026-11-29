@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:38:10+01:00",
+  "generatedAt": "2026-11-29T14:02:36+01:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -59,7 +59,7 @@
       "listingUrl": "https://freebie.ie/free-competitions/cork/east-ferry-farm-christmas-turkey-charity-2026",
       "officialUrl": "https://www.eastferryfarm.com/win-a-free-range-turkey-or-goose-plus-e200-for-your-favourite-charity/",
       "imageUrl": "https://freebie.ie/listing-photos/east-ferry-farm-christmas-turkey-charity-2026.jpg",
-      "noPurchase": false,
+      "noPurchase": true,
       "chanceToWin": true
     },
     {

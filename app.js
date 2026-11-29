@@ -79,8 +79,14 @@ function render() {
     if (item.imageUrl) {
       image.src = item.imageUrl;
       image.alt = "";
+      image.addEventListener("load", () => {
+        if (image.naturalHeight > image.naturalWidth * 1.15) image.classList.add("contain");
+      });
+      image.addEventListener("error", () => {
+        image.closest(".offer-image-wrap").classList.add("image-missing");
+      });
     } else {
-      image.remove();
+      image.closest(".offer-image-wrap").classList.add("image-missing");
     }
     node.querySelector(".offer-badge").textContent = item.badge;
     node.querySelector(".category").textContent = item.category;
