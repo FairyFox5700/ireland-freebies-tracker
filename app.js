@@ -185,7 +185,7 @@ async function init() {
     $("#stat-items").textContent = state.offers.filter((item) => item.type === "free-item").length;
     $("#stat-draws").textContent = state.offers.filter((item) => item.type === "competition").length;
     const generated = new Date(data.generatedAt);
-    $("#freshness").textContent = `Updated ${generated.toLocaleDateString("en-IE", { day: "numeric", month: "short" })} · daily check`;
+    $("#freshness").textContent = `Checked ${generated.toLocaleDateString("en-IE", { day: "numeric", month: "short" })}`;
     render();
   } catch (error) {
     console.error(error);

@@ -150,15 +150,17 @@ footer { min-height: 84px; border-top: 1px solid var(--line); padding: 22px clam
 
 @media (max-width: 620px) {
   .topbar { padding: 0 16px; min-height: 64px; }
-  .freshness { max-width: 160px; font-size: .72rem; }
+  .freshness { max-width: 130px; font-size: .8rem; }
   main { width: min(100% - 24px, 1180px); }
   .intro { padding: 44px 4px 38px; gap: 34px; }
   h1 { font-size: clamp(2.65rem, 14vw, 4.2rem); }
   .summary div { padding: 16px 10px; display: block; }
   .summary span { display: block; margin-top: 2px; }
   .workspace { padding: 12px; border-radius: 12px; }
+  .type-tabs { flex-wrap: wrap; overflow: visible; gap: 7px; padding-bottom: 18px; }
+  .tab { flex: 1 1 calc(50% - 7px); }
   .filters { grid-template-columns: 1fr; }
-  .filters label > span { margin-top: 4px; }
+  .filters label > span { margin-top: 4px; font-size: .82rem; }
   .offer-card { grid-template-columns: 1fr; }
   .offer-image-wrap { min-height: 190px; max-height: 230px; }
   .offer-body { padding: 20px 17px 17px; }
