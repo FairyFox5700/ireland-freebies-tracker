@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T13:38:10+01:00",
+  "region": "Republic of Ireland",
+  "source": {
+    "name": "Freebie.ie",
+    "url": "https://freebie.ie",
+    "sitemap": "https://freebie.ie/sitemap.xml",
+    "robots": "https://freebie.ie/robots.txt",
+    "method": "Public sitemap and listing pages; /api is not used."
+  },
+  "stats": {
+    "eligibleUrls": 9,
+    "published": 8,
+    "freeItems": 3,
+    "competitions": 5,
+    "errors": 0
+  },
+  "offers": [
+    {
+      "id": "park2travel-family-lapland-december-2026",
+      "type": "competition",
+      "title": "Win a three-night family trip to Lapland with Park2Travel",
+      "summary": "Two adults and two children can win a three-night trip to Lapland departing 14 December. The prize includes flights, accommodation and a Santa visit. Answer a question in a comment on the organiser’s competition post.",
+      "category": "Travel",
+      "badge": "FREE COMPETITION",
+      "location": "Online through Park2Travel’s official Facebook, Instagram or TikTok competition post.",
+      "availability": "Entries close Friday 4 December at 11:59pm Irish time. Travel starts Monday 14 December 2026 for three nights.",
+      "howToClaim": "Free entry for Republic of Ireland residents aged 18 or over. Comment on the official competition post naming your favourite travel companion and explaining why. Each genuine separate comment counts. No purchase, follow, like or share required. The family must travel together on the advertised dates with valid documents. Travel insurance and personal spending are the winner’s responsibility.",
+      "requirements": [
+        "Social media",
+        "Age 18+",
+        "Parent/guardian"
+      ],
+      "expires": "2026-12-04",
+      "sourceChecked": "2026-11-24",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/park2travel-family-lapland-december-2026",
+      "officialUrl": "https://www.park2travel.ie/readmore/178",
+      "imageUrl": "https://freebie.ie/listing-photos/lapland-santa-claus-village.jpg",
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "east-ferry-farm-christmas-turkey-charity-2026",
+      "type": "competition",
+      "title": "Win an East Ferry Farm Christmas turkey and €250 for your chosen charity",
+      "summary": "Choose a registered Irish charity you’d like to support this Christmas. One winner takes home a free-range turkey worth €92, and East Ferry Farm gives €250 directly to the charity they nominated.",
+      "category": "Food & drink",
+      "badge": "FREE COMPETITION",
+      "location": "Collect at CGI Food Park in Midleton, Co. Cork, on 23 December, or arrange collection from a participating butcher in Cork or Waterford, subject to availability.",
+      "availability": "Enter by 11.59pm on Friday 11 December 2026, Irish time. The farm announces the winner on Saturday 12 December.",
+      "howToClaim": "Free to enter if you can collect the prize. Follow East Ferry Farm on Facebook or Instagram, then comment on its original giveaway post with the name of a registered Irish charity. You can enter once on each platform. The official page links to both posts.",
+      "requirements": [
+        "Social media",
+        "In-store collection"
+      ],
+      "expires": "2026-12-11",
+      "sourceChecked": "2026-11-25",
+      "listingUrl": "https://freebie.ie/free-competitions/cork/east-ferry-farm-christmas-turkey-charity-2026",
+      "officialUrl": "https://www.eastferryfarm.com/win-a-free-range-turkey-or-goose-plus-e200-for-your-favourite-charity/",
+      "imageUrl": "https://freebie.ie/listing-photos/east-ferry-farm-christmas-turkey-charity-2026.jpg",
+      "noPurchase": false,
+      "chanceToWin": true
+    },
+    {
+      "id": "completecar-ferrari-mondello-park-2026",
+      "type": "competition",
+      "title": "Win a Ferrari F430 driving experience at Mondello Park",
+      "summary": "Drive five laps in a Ferrari F430 at Mondello Park in County Kildare, with an instructor beside you. The prize includes three warm-up laps in a Fiat 500 Abarth and is worth up to €399.",
+      "category": "Experiences",
+      "badge": "FREE COMPETITION",
+      "location": "Enter online with CompleteCar.ie. The driving experience takes place at Mondello Park, near Naas, Co. Kildare.",
+      "availability": "Enter by 11.59pm on Tuesday 15 December 2026, Irish time.",
+      "howToClaim": "Free entry for Republic of Ireland residents aged 18 or over. Answer the Ferrari question on CompleteCar.ie and accept the competition terms. One entry per person. The driver must be over 18 and hold a full manual Irish driving licence. Newsletter signup is optional.",
+      "requirements": [
+        "Newsletter",
+        "Age 18+"
+      ],
+      "expires": "2026-12-15",
+      "sourceChecked": "2026-11-25",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/completecar-ferrari-mondello-park-2026",
+      "officialUrl": "https://www.completecar.ie/competitions/win-a-ferrari-driving-experience-at-mondello-park",
+      "imageUrl": "https://freebie.ie/listing-photos/completecar-ferrari-mondello-park-2026.jpg",
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "cadbury-secret-santa-roi-2026",
+      "type": "free-item",
+      "title": "Cadbury Secret Santa: send a free chocolate bar in ROI",
+      "summary": "This is a gift for someone else, claimed by scanning a genuine Cadbury poster. Have their address ready before starting the timed form. Chocolate and postage are covered when a free allocation is available; neither stock nor delivery before Christmas is guaranteed. If offered a paid alternative, you can decline it.",
+      "category": "Food & drink",
+      "badge": "FREE GIFT",
+      "location": "Participating poster locations in the Republic of Ireland; delivery to a Republic of Ireland address",
+      "availability": "2 November–20 December 2026, closes 23:59. Free allocations released subject to availability.",
+      "howToClaim": "ROI residents 18+; recipient must also be 18+. Smartphone, poster QR scan and SMS verification required. One free bar per sender mobile number, up to three per recipient household. No purchase or postage charge for the free allocation. Employee/family exclusions apply. Optional daily draw has separate terms; it is not guaranteed stock.",
+      "requirements": [
+        "Age 18+"
+      ],
+      "expires": "2026-12-20",
+      "sourceChecked": "2026-11-17",
+      "listingUrl": "https://freebie.ie/free-items/ireland/cadbury-secret-santa-roi-2026",
+      "officialUrl": "https://secretsanta.cadbury.ie/",
+      "imageUrl": "https://freebie.ie/guide-photos/chocolate.webp",
+      "noPurchase": true,
+      "chanceToWin": false
+    },
+    {
+      "id": "coca-cola-christmas-app-draws-2026",
+      "type": "competition",
+      "title": "Coca-Cola Christmas draws: merchandise, vouchers and a Lapland trip",
+      "summary": "The free app-entry route means you do not need to buy a drink. Weekly prizes include Coca-Cola merchandise, cinema tickets and £/€10 Just Eat vouchers. A separate grand draw offers a four-person Lapland trip from Dublin. It cannot be taken in November or December; extra meals, travel to Dublin and other excluded costs remain yours.",
+      "category": "Vouchers",
+      "badge": "FREE COMPETITION",
+      "location": "Enter through the Coca-Cola App; the Lapland prize departs Dublin Airport.",
+      "availability": "Main promotion: 2 November–28 December 2026, closes 09:00 Irish time. Weekly cutoffs differ; see the official schedule.",
+      "howToClaim": "ROI/NI residents 18+; no purchase. Download the Coca-Cola App, register and answer the weekly question correctly; maximum two entries per person daily. Genuine personal email required; masked/relay addresses excluded. Weekly entries also enter the grand draw. Travel blackouts, passports, driver-licence and hotel security-card conditions apply. This is a chance to win. The later mop-up draw is separate.",
+      "requirements": [
+        "App",
+        "Age 18+"
+      ],
+      "expires": "2026-12-28",
+      "sourceChecked": "2026-11-17",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/coca-cola-christmas-app-draws-2026",
+      "officialUrl": "https://www.coca-cola.com/ie/en/legal/coke-christmas",
+      "imageUrl": "https://freebie.ie/listing-photos/coca-cola-bottles.jpg",
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "rte-this-is-art-2026",
+      "type": "competition",
+      "title": "RTÉ This Is Art! 2026",
+      "summary": "An adult should help a young entrant check the consent and artwork-submission rules. The competition accepts original work rather than a purchased entry.",
+      "category": "Other prizes",
+      "badge": "FREE COMPETITION",
+      "location": "See official details",
+      "availability": "Entries close at midnight on 31 January 2027. Read the official entry and consent rules before preparing an upload.",
+      "howToClaim": "Upload an original artwork online; parent or guardian permission needed",
+      "requirements": [
+        "Parent/guardian",
+        "Upload or creative entry"
+      ],
+      "expires": "2027-01-31",
+      "sourceChecked": "2026-11-04",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/rte-this-is-art-2026",
+      "officialUrl": "https://thisisart.rte.ie/",
+      "imageUrl": "https://freebie.ie/listing-photos/this-is-art-pencils.jpg",
+      "noPurchase": false,
+      "chanceToWin": true
+    },
+    {
+      "id": "boots-aveeno-parenting-welcome-gift",
+      "type": "free-item",
+      "title": "Boots Parenting Club: free Aveeno welcome gift",
+      "summary": "Eligible members can collect an Aveeno Baby Daily Hair and Body Wash 250ml or Baby Kids Bubble Bath 250ml using their issued app offer.",
+      "category": "Beauty & care",
+      "badge": "FREE GIFT",
+      "location": "Boots stores in the Republic of Ireland; staff-assisted checkout",
+      "availability": "No public end date. App offer timing and local stock vary.",
+      "howToClaim": "Free with your issued Boots Parenting Club app offer and Advantage Card. Advantage Card membership requires age 16 or over, and Parenting Club requires consent to its communications. Aveeno eligibility: 12–40 weeks pregnant or child aged 9 weeks to 5 years. Choose one eligible 250ml product. Activate your personal offer and present it at a staffed till; self-checkouts cannot redeem it. Published loading guidance varies between two or three weeks and up to 16 weeks across Boots' pages. Check your app before travelling; stock and personal entitlement are not guaranteed.",
+      "requirements": [
+        "App",
+        "Account or membership",
+        "In-store collection",
+        "Parent/guardian"
+      ],
+      "expires": null,
+      "sourceChecked": "2026-11-18",
+      "listingUrl": "https://freebie.ie/free-items/ireland/boots-aveeno-parenting-welcome-gift",
+      "officialUrl": "https://www.boots.ie/parentingadvice/parenting-club",
+      "imageUrl": "https://freebie.ie/guide-photos/cosmetics.webp",
+      "noPurchase": true,
+      "chanceToWin": false
+    },
+    {
+      "id": "everymum-free-baby-sample-bag-at-supervalu",
+      "type": "free-item",
+      "title": "Everymum: free baby sample bag at SuperValu",
+      "summary": "A bag of product samples, coupons and information for new and expectant parents.",
+      "category": "Family",
+      "badge": "FREE GIFT",
+      "location": "Participating SuperValu stores in the Republic of Ireland; collection only",
+      "availability": "No closing date published; stock varies.",
+      "howToClaim": "No purchase required. Everymum account and voucher required; one bag per new or expected baby. Republic of Ireland collection only, not Northern Ireland. Contents and stock vary. The registration page currently displays a maintenance notice saying registration is disabled; new members may be unable to obtain a voucher.",
+      "requirements": [
+        "Account or membership",
+        "In-store collection",
+        "Parent/guardian"
+      ],
+      "expires": null,
+      "sourceChecked": "2026-11-16",
+      "listingUrl": "https://freebie.ie/free-items/ireland/everymum-free-baby-sample-bag-at-supervalu",
+      "officialUrl": "https://supervalu.ie/real-people/baby-and-toddler/free-baby-gift-bag",
+      "imageUrl": "https://freebie.ie/guide-photos/supervalu-used.webp",
+      "noPurchase": true,
+      "chanceToWin": false
+    }
+  ],
+  "refreshErrors": []
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A daily-updated tracker for legitimate freebies, samples, gifts and no-purchase prize draws available in Ireland.">
+  <meta name="theme-color" content="#176844">
+  <title>Free Finds Ireland</title>
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="app.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to offers</a>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <div><strong>Free Finds</strong><span>Ireland</span></div>
+    </div>
+    <div class="freshness" id="freshness" aria-live="polite">Loading latest check…</div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">FREEBIES, SAMPLES & GIFTS</p>
+        <h1 id="page-title">Worth claiming.<br><em>No card required.</em></h1>
+        <p class="intro-copy">Current offers for people in the Republic of Ireland, separated into free items and chance-to-win prize draws. Conditions and stock still apply.</p>
+      </div>
+      <aside class="safety-note">
+        <strong>Stay scam-safe</strong>
+        <p>A real freebie should not ask for card details or payment to release a prize. Always use the official provider link.</p>
+        <a href="https://www.ccpc.ie/consumers/money/scams/" target="_blank" rel="noopener noreferrer">CCPC scam guidance <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+
+    <section class="summary" aria-label="Tracker summary">
+      <div><strong id="stat-total">—</strong><span>open finds</span></div>
+      <div><strong id="stat-items">—</strong><span>free items</span></div>
+      <div><strong id="stat-draws">—</strong><span>prize draws</span></div>
+      <div><strong id="stat-saved">0</strong><span>saved by you</span></div>
+    </section>
+
+    <section class="workspace" aria-label="Find offers">
+      <div class="type-tabs" role="group" aria-label="Offer type">
+        <button class="tab active" type="button" data-type="all" aria-pressed="true">All</button>
+        <button class="tab" type="button" data-type="free-item" aria-pressed="false">Free items</button>
+        <button class="tab" type="button" data-type="competition" aria-pressed="false">Prize draws</button>
+        <button class="tab" type="button" data-type="saved" aria-pressed="false">Saved</button>
+      </div>
+
+      <div class="filters">
+        <label class="search-field">
+          <span class="visually-hidden">Search offers</span>
+          <input id="search" type="search" placeholder="Search gifts, samples, vouchers…" autocomplete="off">
+        </label>
+        <label>
+          <span>Category</span>
+          <select id="category"><option value="all">All categories</option></select>
+        </label>
+        <label>
+          <span>Requirements</span>
+          <select id="requirement">
+            <option value="all">Any requirement</option>
+            <option value="none">No account or social step</option>
+            <option value="Account or membership">Account / membership</option>
+            <option value="App">App</option>
+            <option value="Social media">Social media</option>
+            <option value="In-store collection">In-store collection</option>
+          </select>
+        </label>
+        <label>
+          <span>Sort by</span>
+          <select id="sort">
+            <option value="closing">Closing soon</option>
+            <option value="checked">Recently checked</option>
+            <option value="items">Free items first</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <div class="results-heading">
+      <div><span id="result-count">0</span> <span id="result-label">finds</span></div>
+      <button id="clear-filters" type="button">Clear filters</button>
+    </div>
+
+    <section id="results" class="offer-list" aria-live="polite" aria-busy="true"></section>
+
+    <section class="method" aria-labelledby="method-title">
+      <div>
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2 id="method-title">Checked daily, claimed by you.</h2>
+      </div>
+      <div class="method-copy">
+        <p>The tracker reads Freebie.ie’s public sitemap and listing pages once each day. Expired dated offers are removed automatically. A sharply reduced or broken refresh is rejected, preserving the last good list.</p>
+        <p><strong>Important:</strong> “Free item” can still require eligibility, membership, collection, or available stock. “Prize draw” is only a chance to win. Read the provider’s terms before sharing personal information.</p>
+        <p><a href="https://freebie.ie/how-freebie-works.html" target="_blank" rel="noopener noreferrer">Source methodology</a> · <a href="https://freebie.ie/competition-safety.html" target="_blank" rel="noopener noreferrer">Competition safety</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Independent tracker for Ireland</span>
+    <span>Offers belong to their providers · No affiliate links</span>
+  </footer>
+
+  <template id="offer-template">
+    <article class="offer-card">
+      <div class="offer-image-wrap">
+        <img class="offer-image" alt="" loading="lazy" decoding="async">
+        <span class="offer-badge"></span>
+      </div>
+      <div class="offer-body">
+        <div class="offer-meta"><span class="category"></span><span class="deadline"></span></div>
+        <h2 class="offer-title"></h2>
+        <p class="offer-summary"></p>
+        <div class="trust-row"></div>
+        <details>
+          <summary>How to claim</summary>
+          <div class="claim-details">
+            <p class="claim-copy"></p>
+            <p class="location"></p>
+            <p class="checked"></p>
+          </div>
+        </details>
+        <div class="offer-actions">
+          <a class="primary-action" target="_blank" rel="noopener noreferrer">Open official offer <span aria-hidden="true">↗</span></a>
+          <button class="save-button" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Save</button>
+        </div>
+        <a class="source-link" target="_blank" rel="noopener noreferrer">Read verified listing</a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
