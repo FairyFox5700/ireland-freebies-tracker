@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:46:16+00:00",
+  "generatedAt": "2026-12-04T15:00:43+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,10 +10,10 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 9,
-    "published": 8,
+    "eligibleUrls": 11,
+    "published": 10,
     "freeItems": 3,
-    "competitions": 5,
+    "competitions": 7,
     "errors": 0
   },
   "offers": [
@@ -63,6 +63,28 @@
       "chanceToWin": true
     },
     {
+      "id": "opw-kilkenny-castle-christmas-colouring-2026",
+      "type": "competition",
+      "title": "OPW Christmas colouring competition: win a Family Heritage Card",
+      "summary": "Colour the official Kilkenny Castle sheet for a chance to win an annual OPW Family Heritage Card, normally €90. Download the sheet from Heritage Ireland, then have an adult email a photo of the finished entry to heritagemarketing@opw.ie.",
+      "category": "Family",
+      "badge": "FREE COMPETITION",
+      "location": "Enter by email to OPW; no visit required.",
+      "availability": "Enter by Saturday 12 December 2026. OPW gives no closing time. Winner announced Wednesday 16 December.",
+      "howToClaim": "Free for children aged 12 and under. OPW does not publish an additional residency rule or entry cap on the linked instructions.",
+      "requirements": [
+        "App",
+        "Parent/guardian"
+      ],
+      "expires": "2026-12-12",
+      "sourceChecked": "2026-12-04",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/opw-kilkenny-castle-christmas-colouring-2026",
+      "officialUrl": "https://heritageireland.ie/visit/christmas-2026/",
+      "imageUrl": null,
+      "noPurchase": false,
+      "chanceToWin": true
+    },
+    {
       "id": "completecar-ferrari-mondello-park-2026",
       "type": "competition",
       "title": "Win a Ferrari F430 driving experience at Mondello Park",
@@ -104,6 +126,28 @@
       "imageUrl": "https://freebie.ie/guide-photos/chocolate.webp",
       "noPurchase": true,
       "chanceToWin": false
+    },
+    {
+      "id": "shaws-sunway-family-lapland-2027",
+      "type": "competition",
+      "title": "Win a 2027 family trip to Lapland with Shaws and Sunway",
+      "summary": "Pick up and complete an entry form in a Shaws store to enter a draw for a Lapland trip for two adults and two children. Travel is on a fixed November 2027 departure from Dublin; check the full prize conditions before entering.",
+      "category": "Travel",
+      "badge": "FREE COMPETITION",
+      "location": "In person at Shaws stores in the Republic of Ireland.",
+      "availability": "Enter during store hours by Sunday 20 December 2026. Draw: Thursday 24 December.",
+      "howToClaim": "No purchase necessary. One form per family. Entrant must be 18+ and resident in the Republic of Ireland. Both children must be under 12 on the travel date.",
+      "requirements": [
+        "Age 18+",
+        "Parent/guardian"
+      ],
+      "expires": "2026-12-24",
+      "sourceChecked": "2026-12-04",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/shaws-sunway-family-lapland-2027",
+      "officialUrl": "https://shaws.ie/pages/win-sunway-holiday-worth-6500",
+      "imageUrl": null,
+      "noPurchase": true,
+      "chanceToWin": true
     },
     {
       "id": "coca-cola-christmas-app-draws-2026",
