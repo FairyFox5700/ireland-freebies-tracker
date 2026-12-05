@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:00:43+00:00",
+  "generatedAt": "2026-12-05T15:45:20+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,36 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 11,
-    "published": 10,
+    "eligibleUrls": 10,
+    "published": 9,
     "freeItems": 3,
-    "competitions": 7,
+    "competitions": 6,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "park2travel-family-lapland-december-2026",
-      "type": "competition",
-      "title": "Win a three-night family trip to Lapland with Park2Travel",
-      "summary": "Two adults and two children can win a three-night trip to Lapland departing 14 December. The prize includes flights, accommodation and a Santa visit. Answer a question in a comment on the organiser’s competition post.",
-      "category": "Travel",
-      "badge": "FREE COMPETITION",
-      "location": "Online through Park2Travel’s official Facebook, Instagram or TikTok competition post.",
-      "availability": "Entries close Friday 4 December at 11:59pm Irish time. Travel starts Monday 14 December 2026 for three nights.",
-      "howToClaim": "Free entry for Republic of Ireland residents aged 18 or over. Comment on the official competition post naming your favourite travel companion and explaining why. Each genuine separate comment counts. No purchase, follow, like or share required. The family must travel together on the advertised dates with valid documents. Travel insurance and personal spending are the winner’s responsibility.",
-      "requirements": [
-        "Social media",
-        "Age 18+",
-        "Parent/guardian"
-      ],
-      "expires": "2026-12-04",
-      "sourceChecked": "2026-11-24",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/park2travel-family-lapland-december-2026",
-      "officialUrl": "https://www.park2travel.ie/readmore/178",
-      "imageUrl": "https://freebie.ie/listing-photos/lapland-santa-claus-village.jpg",
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "east-ferry-farm-christmas-turkey-charity-2026",
       "type": "competition",
