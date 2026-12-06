@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:45:20+00:00",
+  "generatedAt": "2026-12-06T15:47:28+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,10 +10,10 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 10,
-    "published": 9,
+    "eligibleUrls": 11,
+    "published": 10,
     "freeItems": 3,
-    "competitions": 6,
+    "competitions": 7,
     "errors": 0
   },
   "offers": [
@@ -145,6 +145,27 @@
       "listingUrl": "https://freebie.ie/free-competitions/ireland/coca-cola-christmas-app-draws-2026",
       "officialUrl": "https://www.coca-cola.com/ie/en/legal/coke-christmas",
       "imageUrl": "https://freebie.ie/listing-photos/coca-cola-bottles.jpg",
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "ford-ireland-win-london-marathon-2027",
+      "type": "competition",
+      "title": "Ford Ireland: win a place in the 2027 London Marathon",
+      "summary": "Ford Ireland is giving away three individual race entries, one per winner, for 24 or 25 April 2027. The prize is the race entry only. Winners cover their own travel, accommodation and other expenses.",
+      "category": "Other prizes",
+      "badge": "FREE COMPETITION",
+      "location": "Online entry through Ford Ireland; race in London",
+      "availability": "Enter by 31 December 2026 at 11:59pm Irish time. Winning places are allocated for 24 or 25 April 2027.",
+      "howToClaim": "Free to enter with no purchase. Republic of Ireland residents aged 18 or over, one entry per person. Use Ford’s form and review its privacy and marketing choices before submitting.",
+      "requirements": [
+        "Age 18+"
+      ],
+      "expires": "2026-12-31",
+      "sourceChecked": "2026-12-05",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/ford-ireland-win-london-marathon-2027",
+      "officialUrl": "https://www.ford.ie/shop/next-steps/ford-promotions/london-marathon",
+      "imageUrl": null,
       "noPurchase": true,
       "chanceToWin": true
     },
