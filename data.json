@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:53:26+00:00",
+  "generatedAt": "2026-12-08T18:44:56+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,10 +10,10 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 11,
-    "published": 10,
+    "eligibleUrls": 12,
+    "published": 11,
     "freeItems": 3,
-    "competitions": 7,
+    "competitions": 8,
     "errors": 0
   },
   "offers": [
@@ -170,25 +170,47 @@
       "chanceToWin": true
     },
     {
+      "id": "eddie-rockets-kids-blast-pass-2027",
+      "type": "competition",
+      "title": "Eddie Rocket’s Kids Blast Pass: win a €2,500 family holiday",
+      "summary": "Children aged 12 and under can pick up a free Blast Pass at a participating diner while booklets are available. Complete three missions, then a parent or guardian fills out page 8 and returns it in person to a participating diner’s entry box.",
+      "category": "Travel",
+      "badge": "FREE COMPETITION",
+      "location": "Participating Eddie Rocket’s diners in the Republic of Ireland",
+      "availability": "Entries close 31 January 2027. Check the diner’s opening hours before making a trip.",
+      "howToClaim": "No purchase needed for stickers or entry. One sticker per visit. The parent or guardian entering must be 18+ and live in the Republic of Ireland. Check your diner has booklets before travelling.",
+      "requirements": [
+        "Age 18+",
+        "Parent/guardian"
+      ],
+      "expires": "2027-01-31",
+      "sourceChecked": "2026-12-08",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/eddie-rockets-kids-blast-pass-2027",
+      "officialUrl": "https://www.eddierockets.ie/blastpass",
+      "imageUrl": null,
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
       "id": "rte-this-is-art-2026",
       "type": "competition",
       "title": "RTÉ This Is Art! 2026",
-      "summary": "An adult should help a young entrant check the consent and artwork-submission rules. The competition accepts original work rather than a purchased entry.",
+      "summary": "Young artists in all 32 counties, including Northern Ireland, can enter original artwork on the theme “This is Us!” It’s about people, relationships and what belonging means to you.",
       "category": "Other prizes",
       "badge": "FREE COMPETITION",
       "location": "See official details",
-      "availability": "Entries close at midnight on 31 January 2027. Read the official entry and consent rules before preparing an upload.",
-      "howToClaim": "Upload an original artwork online; parent or guardian permission needed",
+      "availability": "Entries close at midnight on 31 January 2027.",
+      "howToClaim": "Free to enter for young people aged 18 or under on 31 January 2027 who live on the island of Ireland. Check RTÉ’s age bands, group category and parent or guardian guidance before uploading.",
       "requirements": [
         "Parent/guardian",
         "Upload or creative entry"
       ],
       "expires": "2027-01-31",
-      "sourceChecked": "2026-11-04",
+      "sourceChecked": "2026-12-08",
       "listingUrl": "https://freebie.ie/free-competitions/ireland/rte-this-is-art-2026",
       "officialUrl": "https://thisisart.rte.ie/",
       "imageUrl": "https://freebie.ie/listing-photos/this-is-art-pencils.jpg",
-      "noPurchase": false,
+      "noPurchase": true,
       "chanceToWin": true
     },
     {
