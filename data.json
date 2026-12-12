@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:43:02+00:00",
+  "generatedAt": "2026-12-12T22:26:49+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,35 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 12,
-    "published": 11,
+    "eligibleUrls": 11,
+    "published": 10,
     "freeItems": 3,
-    "competitions": 8,
+    "competitions": 7,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "east-ferry-farm-christmas-turkey-charity-2026",
-      "type": "competition",
-      "title": "Win an East Ferry Farm Christmas turkey and €250 for your chosen charity",
-      "summary": "Choose a registered Irish charity you’d like to support this Christmas. One winner takes home a free-range turkey worth €92, and East Ferry Farm gives €250 directly to the charity they nominated.",
-      "category": "Food & drink",
-      "badge": "FREE COMPETITION",
-      "location": "Collect at CGI Food Park in Midleton, Co. Cork, on 23 December, or arrange collection from a participating butcher in Cork or Waterford, subject to availability.",
-      "availability": "Enter by 11.59pm on Friday 11 December 2026, Irish time. The farm announces the winner on Saturday 12 December.",
-      "howToClaim": "Free to enter if you can collect the prize. Follow East Ferry Farm on Facebook or Instagram, then comment on its original giveaway post with the name of a registered Irish charity. You can enter once on each platform. The official page links to both posts.",
-      "requirements": [
-        "Social media",
-        "In-store collection"
-      ],
-      "expires": "2026-12-11",
-      "sourceChecked": "2026-11-25",
-      "listingUrl": "https://freebie.ie/free-competitions/cork/east-ferry-farm-christmas-turkey-charity-2026",
-      "officialUrl": "https://www.eastferryfarm.com/win-a-free-range-turkey-or-goose-plus-e200-for-your-favourite-charity/",
-      "imageUrl": "https://freebie.ie/listing-photos/east-ferry-farm-christmas-turkey-charity-2026.jpg",
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "opw-kilkenny-castle-christmas-colouring-2026",
       "type": "competition",
