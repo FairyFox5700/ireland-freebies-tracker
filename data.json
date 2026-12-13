@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:26:49+00:00",
+  "generatedAt": "2026-12-13T21:54:22+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,35 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 11,
-    "published": 10,
+    "eligibleUrls": 10,
+    "published": 9,
     "freeItems": 3,
-    "competitions": 7,
+    "competitions": 6,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "opw-kilkenny-castle-christmas-colouring-2026",
-      "type": "competition",
-      "title": "OPW Christmas colouring competition: win a Family Heritage Card",
-      "summary": "Colour the official Kilkenny Castle sheet for a chance to win an annual OPW Family Heritage Card, normally €90. Download the sheet from Heritage Ireland, then have an adult email a photo of the finished entry to heritagemarketing@opw.ie.",
-      "category": "Family",
-      "badge": "FREE COMPETITION",
-      "location": "Enter by email to OPW; no visit required.",
-      "availability": "Enter by Saturday 12 December 2026. OPW gives no closing time. Winner announced Wednesday 16 December.",
-      "howToClaim": "Free for children aged 12 and under. OPW does not publish an additional residency rule or entry cap on the linked instructions.",
-      "requirements": [
-        "App",
-        "Parent/guardian"
-      ],
-      "expires": "2026-12-12",
-      "sourceChecked": "2026-12-04",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/opw-kilkenny-castle-christmas-colouring-2026",
-      "officialUrl": "https://heritageireland.ie/visit/christmas-2026/",
-      "imageUrl": null,
-      "noPurchase": false,
-      "chanceToWin": true
-    },
     {
       "id": "completecar-ferrari-mondello-park-2026",
       "type": "competition",
