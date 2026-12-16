@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:07:01+00:00",
+  "generatedAt": "2026-12-16T02:28:36+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,35 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 10,
-    "published": 9,
+    "eligibleUrls": 9,
+    "published": 8,
     "freeItems": 3,
-    "competitions": 6,
+    "competitions": 5,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "completecar-ferrari-mondello-park-2026",
-      "type": "competition",
-      "title": "Win a Ferrari F430 driving experience at Mondello Park",
-      "summary": "Drive five laps in a Ferrari F430 at Mondello Park in County Kildare, with an instructor beside you. The prize includes three warm-up laps in a Fiat 500 Abarth and is worth up to €399.",
-      "category": "Experiences",
-      "badge": "FREE COMPETITION",
-      "location": "Enter online with CompleteCar.ie. The driving experience takes place at Mondello Park, near Naas, Co. Kildare.",
-      "availability": "Enter by 11.59pm on Tuesday 15 December 2026, Irish time.",
-      "howToClaim": "Free entry for Republic of Ireland residents aged 18 or over. Answer the Ferrari question on CompleteCar.ie and accept the competition terms. One entry per person. The driver must be over 18 and hold a full manual Irish driving licence. Newsletter signup is optional.",
-      "requirements": [
-        "Newsletter",
-        "Age 18+"
-      ],
-      "expires": "2026-12-15",
-      "sourceChecked": "2026-11-25",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/completecar-ferrari-mondello-park-2026",
-      "officialUrl": "https://www.completecar.ie/competitions/win-a-ferrari-driving-experience-at-mondello-park",
-      "imageUrl": "https://freebie.ie/listing-photos/completecar-ferrari-mondello-park-2026.jpg",
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "cadbury-secret-santa-roi-2026",
       "type": "free-item",
