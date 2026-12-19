@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:58:40+00:00",
+  "generatedAt": "2026-12-19T12:28:25+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,10 +10,10 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 9,
-    "published": 8,
+    "eligibleUrls": 10,
+    "published": 9,
     "freeItems": 3,
-    "competitions": 5,
+    "competitions": 6,
     "errors": 0
   },
   "offers": [
@@ -57,6 +57,27 @@
       "listingUrl": "https://freebie.ie/free-competitions/ireland/shaws-sunway-family-lapland-2027",
       "officialUrl": "https://shaws.ie/pages/win-sunway-holiday-worth-6500",
       "imageUrl": null,
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "visit-belfast-festive-fridays-rabbit-hotel-lunns-2026",
+      "type": "competition",
+      "title": "Win a spa stay for two and a £250 Lunn’s gift card",
+      "summary": "Visit Belfast’s final Festive Fridays draw includes an overnight stay for two at The Rabbit Hotel & Retreat in Templepatrick, with breakfast, spa access, a clay ritual and a treatment each. The stay is valid Sunday to Friday within six months of issue, subject to availability, excluding bank and public holidays.",
+      "category": "Vouchers",
+      "badge": "FREE COMPETITION",
+      "location": "Online entry via Visit Belfast. Hotel prize at The Rabbit Hotel & Retreat, Templepatrick, Co. Antrim.",
+      "availability": "Enter by noon on Thursday 24 December 2026 (Belfast and Dublin time). The winner is contacted by phone and has 24 hours to respond before Visit Belfast may redraw.",
+      "howToClaim": "Free online entry, no purchase. Open to residents of Northern Ireland, the Republic of Ireland and Great Britain. Winner must be 18 or over. The form asks for a phone number and postcode or Eircode; both marketing checkboxes are optional.",
+      "requirements": [
+        "Age 18+"
+      ],
+      "expires": "2026-12-24",
+      "sourceChecked": "2026-12-19",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/visit-belfast-festive-fridays-rabbit-hotel-lunns-2026",
+      "officialUrl": "https://visitbelfast.com/competitions/festive-fridays/week-six/",
+      "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
       "noPurchase": true,
       "chanceToWin": true
     },
