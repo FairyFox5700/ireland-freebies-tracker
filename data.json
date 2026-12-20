@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:28:25+00:00",
+  "generatedAt": "2026-12-20T12:35:05+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,9 +10,9 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 10,
-    "published": 9,
-    "freeItems": 3,
+    "eligibleUrls": 11,
+    "published": 10,
+    "freeItems": 4,
     "competitions": 6,
     "errors": 0
   },
@@ -212,6 +212,27 @@
       "listingUrl": "https://freebie.ie/free-items/ireland/everymum-free-baby-sample-bag-at-supervalu",
       "officialUrl": "https://supervalu.ie/real-people/baby-and-toddler/free-baby-gift-bag",
       "imageUrl": "https://freebie.ie/guide-photos/supervalu-used.webp",
+      "noPurchase": true,
+      "chanceToWin": false
+    },
+    {
+      "id": "lucht-oiche-christmas-quiz-scoresheet",
+      "type": "free-item",
+      "title": "Free printable Christmas table quiz scoresheet",
+      "summary": "Hosting your own quiz? Lucht Oíche’s free scorekeeper handles up to 12 teams, six rounds and a picture round. Keep score on screen or print a blank sheet. It doesn’t include quiz questions.",
+      "category": "Gifts & items",
+      "badge": "FREE GIFT",
+      "location": "Online, from Lucht Oíche.",
+      "availability": "Open the scorekeeper, choose your number of teams and select Print blank sheet for a paper copy.",
+      "howToClaim": "The scorekeeper and blank scoresheet are free. No account, payment or email is needed. The separately linked quiz questions and printables bundle are paid and optional.",
+      "requirements": [
+        "Account or membership"
+      ],
+      "expires": null,
+      "sourceChecked": "2026-12-19",
+      "listingUrl": "https://freebie.ie/free-items/ireland/lucht-oiche-christmas-quiz-scoresheet",
+      "officialUrl": "https://kestrel-workshop.cangremlin.chatgpt.site/christmas-quiz-scorekeeper",
+      "imageUrl": null,
       "noPurchase": true,
       "chanceToWin": false
     }
