@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:35:05+00:00",
+  "generatedAt": "2026-12-21T15:44:01+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,56 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 11,
-    "published": 10,
+    "eligibleUrls": 10,
+    "published": 9,
     "freeItems": 4,
-    "competitions": 6,
+    "competitions": 5,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "cadbury-secret-santa-roi-2026",
-      "type": "free-item",
-      "title": "Cadbury Secret Santa: send a free chocolate bar in ROI",
-      "summary": "This is a gift for someone else, claimed by scanning a genuine Cadbury poster. Have their address ready before starting the timed form. Chocolate and postage are covered when a free allocation is available; neither stock nor delivery before Christmas is guaranteed. If offered a paid alternative, you can decline it.",
-      "category": "Food & drink",
-      "badge": "FREE GIFT",
-      "location": "Participating poster locations in the Republic of Ireland; delivery to a Republic of Ireland address",
-      "availability": "2 November–20 December 2026, closes 23:59. Free allocations released subject to availability.",
-      "howToClaim": "ROI residents 18+; recipient must also be 18+. Smartphone, poster QR scan and SMS verification required. One free bar per sender mobile number, up to three per recipient household. No purchase or postage charge for the free allocation. Employee/family exclusions apply. Optional daily draw has separate terms; it is not guaranteed stock.",
-      "requirements": [
-        "Age 18+"
-      ],
-      "expires": "2026-12-20",
-      "sourceChecked": "2026-11-17",
-      "listingUrl": "https://freebie.ie/free-items/ireland/cadbury-secret-santa-roi-2026",
-      "officialUrl": "https://secretsanta.cadbury.ie/",
-      "imageUrl": "https://freebie.ie/guide-photos/chocolate.webp",
-      "noPurchase": true,
-      "chanceToWin": false
-    },
-    {
-      "id": "shaws-sunway-family-lapland-2027",
-      "type": "competition",
-      "title": "Win a 2027 family trip to Lapland with Shaws and Sunway",
-      "summary": "Pick up and complete an entry form in a Shaws store to enter a draw for a Lapland trip for two adults and two children. Travel is on a fixed November 2027 departure from Dublin; check the full prize conditions before entering.",
-      "category": "Travel",
-      "badge": "FREE COMPETITION",
-      "location": "In person at Shaws stores in the Republic of Ireland.",
-      "availability": "Enter during store hours by Sunday 20 December 2026. Draw: Thursday 24 December.",
-      "howToClaim": "No purchase necessary. One form per family. Entrant must be 18+ and resident in the Republic of Ireland. Both children must be under 12 on the travel date.",
-      "requirements": [
-        "Age 18+",
-        "Parent/guardian"
-      ],
-      "expires": "2026-12-24",
-      "sourceChecked": "2026-12-04",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/shaws-sunway-family-lapland-2027",
-      "officialUrl": "https://shaws.ie/pages/win-sunway-holiday-worth-6500",
-      "imageUrl": null,
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "visit-belfast-festive-fridays-rabbit-hotel-lunns-2026",
       "type": "competition",
@@ -80,6 +37,27 @@
       "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
       "noPurchase": true,
       "chanceToWin": true
+    },
+    {
+      "id": "tadabim-free-santy-video-dec2026",
+      "type": "free-item",
+      "title": "Free personalised Santy video hello for up to three children",
+      "summary": "Irish small business Tadabim offers one short AI-generated greeting from Santy for up to three children. A parent or guardian enters first names and their own email for delivery; no payment details are shown on the free form. Longer personalised videos are separate paid products.",
+      "category": "Tickets",
+      "badge": "FREE GIFT",
+      "location": "Online through Tadabim (Meath-based Irish business)",
+      "availability": "The founder confirms free Christmas requests close at 3pm Irish time on Thursday 24 December 2026.",
+      "howToClaim": "One free video per email. Parent or legal guardian only. Optional marketing checkbox can be left unchecked. Tadabim states that the free request and clip are deleted on 31 January; read the provider’s privacy notice before entering children’s first names.",
+      "requirements": [
+        "Parent/guardian"
+      ],
+      "expires": "2026-12-24",
+      "sourceChecked": "2026-12-21",
+      "listingUrl": "https://freebie.ie/free-items/ireland/tadabim-free-santy-video-dec2026",
+      "officialUrl": "https://tadabim.com/ie/hello",
+      "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
+      "noPurchase": true,
+      "chanceToWin": false
     },
     {
       "id": "coca-cola-christmas-app-draws-2026",
