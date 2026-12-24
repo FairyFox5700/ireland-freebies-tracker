@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:00:02+00:00",
+  "generatedAt": "2026-12-24T14:03:24+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,34 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 10,
-    "published": 9,
+    "eligibleUrls": 11,
+    "published": 10,
     "freeItems": 4,
-    "competitions": 5,
+    "competitions": 6,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "visit-belfast-festive-fridays-rabbit-hotel-lunns-2026",
-      "type": "competition",
-      "title": "Win a spa stay for two and a £250 Lunn’s gift card",
-      "summary": "Visit Belfast’s final Festive Fridays draw includes an overnight stay for two at The Rabbit Hotel & Retreat in Templepatrick, with breakfast, spa access, a clay ritual and a treatment each. The stay is valid Sunday to Friday within six months of issue, subject to availability, excluding bank and public holidays.",
-      "category": "Vouchers",
-      "badge": "FREE COMPETITION",
-      "location": "Online entry via Visit Belfast. Hotel prize at The Rabbit Hotel & Retreat, Templepatrick, Co. Antrim.",
-      "availability": "Enter by noon on Thursday 24 December 2026 (Belfast and Dublin time). The winner is contacted by phone and has 24 hours to respond before Visit Belfast may redraw.",
-      "howToClaim": "Free online entry, no purchase. Open to residents of Northern Ireland, the Republic of Ireland and Great Britain. Winner must be 18 or over. The form asks for a phone number and postcode or Eircode; both marketing checkboxes are optional.",
-      "requirements": [
-        "Age 18+"
-      ],
-      "expires": "2026-12-24",
-      "sourceChecked": "2026-12-19",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/visit-belfast-festive-fridays-rabbit-hotel-lunns-2026",
-      "officialUrl": "https://visitbelfast.com/competitions/festive-fridays/week-six/",
-      "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "tadabim-free-santy-video-dec2026",
       "type": "free-item",
@@ -58,6 +37,27 @@
       "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
       "noPurchase": true,
       "chanceToWin": false
+    },
+    {
+      "id": "viventura-christmas-travel-quiz-2026",
+      "type": "competition",
+      "title": "Viventura Christmas travel quiz: win one of five trip places",
+      "summary": "For UK residents aged 18+, including Northern Ireland. Answer daily travel questions for a chance to win a small-group trip place for one person to Japan, Namibia and Botswana, China, India or Costa Rica. The five highest scorers across participating markets win; ties are decided by random draw. Partner prizes are also available. Flights are excluded.",
+      "category": "Travel",
+      "badge": "FREE COMPETITION",
+      "location": "Online (UK residents, including Northern Ireland)",
+      "availability": "Closes 25 December 2026 at 11:59pm GMT. Daily quiz runs 1–25 December.",
+      "howToClaim": "Free registration; no purchase necessary. UK residents aged 18+ only, including Northern Ireland. Republic of Ireland residents are not eligible. Each trip prize is for one person. Flights, insurance and other extras not expressly included are excluded; winners pay their own passport, visa and vaccination costs. Trips are subject to availability and the organiser's terms. Multiple-email and automated entries are prohibited.",
+      "requirements": [
+        "Age 18+"
+      ],
+      "expires": "2026-12-25",
+      "sourceChecked": "2026-12-23",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/viventura-christmas-travel-quiz-2026",
+      "officialUrl": "https://www.viventura.co.uk/game",
+      "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
+      "noPurchase": true,
+      "chanceToWin": true
     },
     {
       "id": "coca-cola-christmas-app-draws-2026",
@@ -99,6 +99,29 @@
       "listingUrl": "https://freebie.ie/free-competitions/ireland/ford-ireland-win-london-marathon-2027",
       "officialUrl": "https://www.ford.ie/shop/next-steps/ford-promotions/london-marathon",
       "imageUrl": null,
+      "noPurchase": true,
+      "chanceToWin": true
+    },
+    {
+      "id": "annapurna-art-entwined-temptation-giveaway-2027",
+      "type": "competition",
+      "title": "Win a $5,000 original painting from Annapurna Art",
+      "summary": "One winner receives Entwined Temptation, an original acrylic painting by Avinash Vishvakarma, with a stated retail value of US$5,000. The sponsor covers eligible shipping, insurance, duties and import taxes; the artwork arrives rolled with DIY stretcher bars and hardware. Framing and professional installation are not included.",
+      "category": "Other prizes",
+      "badge": "FREE COMPETITION",
+      "location": "Online — Annapurna Art official giveaway",
+      "availability": "Closes 4 January 2027 at 06:15 Irish time; random draw 5 January 2027.",
+      "howToClaim": "Free to enter, no purchase. Entrants must be 18+ and of legal age in their eligible country; worldwide, subject to sponsor destination eligibility. One entry per person/email; complete the form personally and confirm the newsletter subscription by email before closing. Employees and immediate families excluded.",
+      "requirements": [
+        "Newsletter",
+        "Age 18+",
+        "Upload or creative entry"
+      ],
+      "expires": "2027-01-04",
+      "sourceChecked": "2026-12-23",
+      "listingUrl": "https://freebie.ie/free-competitions/ireland/annapurna-art-entwined-temptation-giveaway-2027",
+      "officialUrl": "https://annapurnaart.com/giveaway/above-and-beyond-original-art-giveaway-2026",
+      "imageUrl": "https://freebie.ie/listing-photos/annapurna-art-entwined-temptation.webp",
       "noPurchase": true,
       "chanceToWin": true
     },
