@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:03:24+00:00",
+  "generatedAt": "2026-12-25T14:00:04+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,34 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 11,
-    "published": 10,
-    "freeItems": 4,
+    "eligibleUrls": 10,
+    "published": 9,
+    "freeItems": 3,
     "competitions": 6,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "tadabim-free-santy-video-dec2026",
-      "type": "free-item",
-      "title": "Free personalised Santy video hello for up to three children",
-      "summary": "Irish small business Tadabim offers one short AI-generated greeting from Santy for up to three children. A parent or guardian enters first names and their own email for delivery; no payment details are shown on the free form. Longer personalised videos are separate paid products.",
-      "category": "Tickets",
-      "badge": "FREE GIFT",
-      "location": "Online through Tadabim (Meath-based Irish business)",
-      "availability": "The founder confirms free Christmas requests close at 3pm Irish time on Thursday 24 December 2026.",
-      "howToClaim": "One free video per email. Parent or legal guardian only. Optional marketing checkbox can be left unchecked. Tadabim states that the free request and clip are deleted on 31 January; read the provider’s privacy notice before entering children’s first names.",
-      "requirements": [
-        "Parent/guardian"
-      ],
-      "expires": "2026-12-24",
-      "sourceChecked": "2026-12-21",
-      "listingUrl": "https://freebie.ie/free-items/ireland/tadabim-free-santy-video-dec2026",
-      "officialUrl": "https://tadabim.com/ie/hello",
-      "imageUrl": "https://freebie.ie/guide-photos/gifts.webp",
-      "noPurchase": true,
-      "chanceToWin": false
-    },
     {
       "id": "viventura-christmas-travel-quiz-2026",
       "type": "competition",
