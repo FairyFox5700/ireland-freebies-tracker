@@ -40,7 +40,7 @@ node --check app.js
 
 ## Automation
 
-- `.github/workflows/refresh.yml` refreshes the snapshot daily at 06:17 UTC and commits only when data changes.
+- `.github/workflows/refresh.yml` refreshes the snapshot daily at 06:17 UTC, commits data changes, and sends a Telegram alert when new offer IDs appear.
 - `.github/workflows/pages.yml` tests and deploys the static dashboard to GitHub Pages.
 
 ## License

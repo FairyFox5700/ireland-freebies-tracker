@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - name: Run tests
         run: python -m unittest discover -s tests -v
+      - name: Keep previous snapshot
+        run: cp data.json /tmp/data-before.json
       - name: Refresh verified listings
         run: python update.py
       - name: Validate data
@@ -37,3 +39,8 @@ jobs:
           git add data.json
           git commit -m "chore: refresh Ireland free finds"
           git push
+      - name: Notify Telegram about new offers
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+        run: python notify.py --before /tmp/data-before.json --after data.json
