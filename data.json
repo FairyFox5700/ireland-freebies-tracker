@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:35:15+00:00",
+  "generatedAt": "2026-12-28T16:55:18+00:00",
   "region": "Republic of Ireland",
   "source": {
     "name": "Freebie.ie",
@@ -10,35 +10,13 @@
     "method": "Public sitemap and listing pages; /api is not used."
   },
   "stats": {
-    "eligibleUrls": 9,
-    "published": 8,
+    "eligibleUrls": 8,
+    "published": 7,
     "freeItems": 3,
-    "competitions": 5,
+    "competitions": 4,
     "errors": 0
   },
   "offers": [
-    {
-      "id": "coca-cola-christmas-app-draws-2026",
-      "type": "competition",
-      "title": "Coca-Cola Christmas draws: merchandise, vouchers and a Lapland trip",
-      "summary": "The free app-entry route means you do not need to buy a drink. Weekly prizes include Coca-Cola merchandise, cinema tickets and £/€10 Just Eat vouchers. A separate grand draw offers a four-person Lapland trip from Dublin. It cannot be taken in November or December; extra meals, travel to Dublin and other excluded costs remain yours.",
-      "category": "Vouchers",
-      "badge": "FREE COMPETITION",
-      "location": "Enter through the Coca-Cola App; the Lapland prize departs Dublin Airport.",
-      "availability": "Main promotion: 2 November–28 December 2026, closes 09:00 Irish time. Weekly cutoffs differ; see the official schedule.",
-      "howToClaim": "ROI/NI residents 18+; no purchase. Download the Coca-Cola App, register and answer the weekly question correctly; maximum two entries per person daily. Genuine personal email required; masked/relay addresses excluded. Weekly entries also enter the grand draw. Travel blackouts, passports, driver-licence and hotel security-card conditions apply. This is a chance to win. The later mop-up draw is separate.",
-      "requirements": [
-        "App",
-        "Age 18+"
-      ],
-      "expires": "2026-12-28",
-      "sourceChecked": "2026-11-17",
-      "listingUrl": "https://freebie.ie/free-competitions/ireland/coca-cola-christmas-app-draws-2026",
-      "officialUrl": "https://www.coca-cola.com/ie/en/legal/coke-christmas",
-      "imageUrl": "https://freebie.ie/listing-photos/coca-cola-bottles.jpg",
-      "noPurchase": true,
-      "chanceToWin": true
-    },
     {
       "id": "ford-ireland-win-london-marathon-2027",
       "type": "competition",
